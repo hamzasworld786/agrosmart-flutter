@@ -1,0 +1,167 @@
+# # name: agrosmart_app
+# # description: "AgroSmart - Intelligent Crop, Fertilizer, Pesticide & Weather Advisory System"
+# # publish_to: 'none'
+
+# # version: 1.0.0+1
+
+# # environment:
+# #   sdk: ^3.8.1
+
+# # dependencies:
+# #   flutter:
+# #     sdk: flutter
+  
+# #   # Firebase
+# #   firebase_core: ^3.12.0
+# #   firebase_auth: ^5.5.0
+  
+# #   # Networking
+# #   http: ^1.6.0
+  
+# #   # State Management
+# #   provider: ^6.1.5
+  
+# #   # Database
+# #   sqflite: ^2.3.0
+# #   path_provider: ^2.1.5
+# #   path: ^1.9.0
+  
+# #   # Location
+# #   geolocator: ^14.0.2
+# #   geocoding: ^4.0.0
+  
+# #   # UI
+# #   cupertino_icons: ^1.0.8
+# #   video_player: ^2.10.1
+# #   intl: ^0.20.2
+
+# # dev_dependencies:
+# #   flutter_test:
+# #     sdk: flutter
+# #   flutter_lints: ^5.0.0
+
+# # flutter:
+# #   uses-material-design: true
+
+# #   assets:
+# #     - assets/videos/login_bg.mp4
+# #     - assets/images/login_bg.jpg
+# #     - assets/images/hero.jpg
+# #     - assets/images/crop.jpg
+# #     - assets/images/fertilizer.jpg
+# #     - assets/images/pesticide.jpg
+# #     - assets/images/weather.jpg
+
+
+# name: agrosmart_app
+# description: "AgroSmart - Intelligent Crop, Fertilizer, Pesticide & Weather Advisory System"
+# publish_to: 'none'
+
+# version: 1.0.0+1
+
+# environment:
+#   sdk: ^3.8.1
+
+# dependencies:
+#   flutter:
+#     sdk: flutter
+  
+#   # Firebase
+#   firebase_core: ^3.12.0
+#   firebase_auth: ^5.5.0
+  
+#   # Networking
+#   http: ^1.6.0
+  
+#   # State Management
+#   provider: ^6.1.5
+  
+#   # Database
+#   sqflite: ^2.3.0
+#   path_provider: ^2.1.5
+#   path: ^1.9.0
+  
+#   # Location
+#   geolocator: ^14.0.2
+#   geocoding: ^4.0.0
+  
+#   # UI
+#   cupertino_icons: ^1.0.8
+#   video_player: ^2.10.1
+#   intl: ^0.20.2
+
+# dev_dependencies:
+#   flutter_test:
+#     sdk: flutter
+#   flutter_lints: ^5.0.0
+
+# flutter:
+#   uses-material-design: true
+
+#   assets:
+#     - assets/videos/login_bg.mp4
+#     - assets/images/login_bg.jpg
+#     - assets/images/hero.jpg
+#     - assets/images/crop.jpg
+#     - assets/images/fertilizer.jpg
+#     - assets/images/pesticide.jpg
+#     - assets/images/weather.jpg
+
+#after urdu
+name: agrosmart_app
+description: "AgroSmart - Intelligent Crop, Fertilizer, Pesticide & Weather Advisory System"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^3.12.0
+  firebase_auth: ^5.5.0
+  
+  # Networking
+  http: ^1.6.0
+  
+  # State Management
+  provider: ^6.1.5
+  
+  # Database
+  sqflite: ^2.3.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  
+  # Location
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  video_player: ^2.10.1
+  intl: ^0.20.2
+  
+  # Internationalization
+  easy_localization: ^3.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/login_bg.mp4
+    - assets/images/login_bg.jpg
+    - assets/images/hero.jpg
+    - assets/images/crop.jpg
+    - assets/images/fertilizer.jpg
+    - assets/images/pesticide.jpg
+    - assets/images/weather.jpg
+    - assets/translations/

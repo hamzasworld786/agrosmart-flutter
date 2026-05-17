@@ -1,0 +1,133 @@
+{
+  "app_name": "ایگرومارٹ",
+  
+  "common": {
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "کچھ غلط ہو گیا",
+    "back": "واپس",
+    "save": "محفوظ کریں",
+    "delete": "حذف کریں"
+  },
+  
+  "home": {
+    "title": "ایگرومارٹ",
+    "welcome_back": "خوش آمدید",
+    "our_services": "ہماری خدمات",
+    "history": "تاریخچہ",
+    "saved": "محفوظ",
+    "local": "مقامی",
+    "smart_farming": "ذہین کاشتکاری حل",
+    "ai_powered": "AI سے چلنے والی زرعی مشاورت",
+    
+    "crop_title": "فصل کی سفارش",
+    "crop_subtitle": "اپنی مٹی کے لیے بہترین فصل حاصل کریں",
+    "fertilizer_title": "کھاد کی سفارش",
+    "fertilizer_subtitle": "اپنی فصل کے لیے صحیح کھاد حاصل کریں",
+    "pesticide_title": "کیڑے مار دوا کی سفارش",
+    "pesticide_subtitle": "کیڑوں کی شناخت کریں اور حل حاصل کریں",
+    "weather_title": "موسم کے نکات",
+    "weather_subtitle": "AI سے چلنے والی کاشتکاری مشورہ حاصل کریں"
+  },
+  
+  "login": {
+    "welcome_back": "خوش آمدید!",
+    "create_account": "اکاؤنٹ بنائیں",
+    "email": "ای میل",
+    "password": "پاس ورڈ",
+    "confirm_password": "پاس ورڈ کی تصدیق کریں",
+    "full_name": "مکمل نام",
+    "login_btn": "لاگ ان کریں",
+    "signup_btn": "سائن اپ کریں",
+    "dont_have_account": "اکاؤنٹ نہیں ہے؟ سائن اپ کریں",
+    "already_have_account": "پہلے سے اکاؤنٹ ہے؟ لاگ ان کریں",
+    "email_hint": "آپ@مثال.com",
+    "password_hint": "اپنا پاس ورڈ درج کریں",
+    "confirm_password_hint": "پاس ورڈ دوبارہ درج کریں",
+    "name_hint": "اپنا مکمل نام درج کریں"
+  },
+  
+  "crop_screen": {
+    "title": "فصل کی سفارش",
+    "nitrogen": "نائٹروجن (N)",
+    "phosphorus": "فاسفورس (P)",
+    "potassium": "پوٹاشیم (K)",
+    "temperature": "درجہ حرارت (°C)",
+    "humidity": "نمی (%)",
+    "ph": "پی ایچ قیمت",
+    "rainfall": "بارش (ملی میٹر)",
+    "get_recommendation": "سفارش حاصل کریں",
+    "soil_guide": "مٹی کے پیرامیٹرز گائیڈ"
+  },
+  
+  "fertilizer_screen": {
+    "title": "کھاد کی سفارش",
+    "temperature": "درجہ حرارت (°C)",
+    "humidity": "نمی (%)",
+    "moisture": "نمی (مٹی) (%)",
+    "soil_type": "مٹی کی قسم",
+    "crop_type": "فصل کی قسم",
+    "nitrogen": "نائٹروجن (N)",
+    "potassium": "پوٹاشیم (K)",
+    "phosphorous": "فاسفورس (P)",
+    "get_recommendation": "کھاد کی سفارش حاصل کریں",
+    "fertilizer_guide": "کھاد گائیڈ"
+  },
+  
+  "pesticide_screen": {
+    "title": "کیڑے مار دوا کی سفارش",
+    "crop_name": "فصل کا نام",
+    "problem": "مسئلہ کی تفصیل",
+    "crop_hint": "فصل کا نام درج کریں (مثال: چاول، گندم)",
+    "problem_hint": "کیڑے/بیماری کی تفصیل بتائیں",
+    "get_recommendation": "کیڑے مار دوا کی سفارش حاصل کریں",
+    "pest_guide": "کیڑوں کی شناخت گائیڈ"
+  },
+  
+  "weather_screen": {
+    "title": "موسم کے نکات",
+    "get_location": "میرا مقام حاصل کریں",
+    "manual_entry": "خود مختار طور پر نقاط درج کریں",
+    "use_gps": "GPS استعمال کریں",
+    "latitude": "طول البلد",
+    "longitude": "طول البلد",
+    "get_tips": "موسم کے نکات حاصل کریں",
+    "crop_optional": "فصل کی قسم (اختیاری)",
+    "crop_hint": "مثال: گندم، چاول، مکئی",
+    "advice_title": "موسم کی بنیاد پر مشورہ",
+    "location": "مقام",
+    "temperature": "درجہ حرارت",
+    "humidity": "نمی",
+    "conditions": "حالات",
+    "wind_speed": "ہوا کی رفتار",
+    "farming_advice": "کاشتکاری مشورہ",
+    "quick_select": "فوری انتخاب:"
+  },
+  
+  "history_screen": {
+    "title": "تاریخچہ",
+    "clear_all": "سب حذف کریں",
+    "delete": "حذف کریں",
+    "cancel": "منسوخ کریں",
+    "no_recommendations": "ابھی تک کوئی سفارش نہیں",
+    "empty_message": "سفارشات حاصل کریں تاکہ وہ یہاں دکھیں",
+    "go_home": "ہوم پیج پر جائیں"
+  },
+  
+  "result_screen": {
+    "recommended": "تجویز کردہ",
+    "details": "تفصیلات",
+    "try_another": "دوسری کوشش کریں",
+    "save": "محفوظ کریں",
+    "saved_to_history": "تاریخچہ میں محفوظ",
+    "input_data": "ان پٹ پیرامیٹرز",
+    "result": "نتیجہ",
+    "application_details": "استعمال کی تفصیلات"
+  },
+  
+  "logout": {
+    "title": "لاگ آؤٹ",
+    "confirmation": "کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟",
+    "yes": "لاگ آؤٹ",
+    "no": "منسوخ"
+  }
+}

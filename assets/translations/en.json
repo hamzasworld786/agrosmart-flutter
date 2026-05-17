@@ -1,0 +1,133 @@
+{
+  "app_name": "AgroSmart",
+  
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "save": "Save",
+    "delete": "Delete"
+  },
+  
+  "home": {
+    "title": "AgroSmart",
+    "welcome_back": "Welcome back",
+    "our_services": "Our Services",
+    "history": "History",
+    "saved": "Saved",
+    "local": "Local",
+    "smart_farming": "Smart Farming Solutions",
+    "ai_powered": "AI-Powered Agricultural Advisory",
+    
+    "crop_title": "Crop Recommendation",
+    "crop_subtitle": "Get best crop for your soil",
+    "fertilizer_title": "Fertilizer Recommendation",
+    "fertilizer_subtitle": "Get right fertilizer for your crop",
+    "pesticide_title": "Pesticide Recommendation",
+    "pesticide_subtitle": "Identify pest and get solution",
+    "weather_title": "Weather Tips",
+    "weather_subtitle": "Get AI-powered farming advice"
+  },
+  
+  "login": {
+    "welcome_back": "Welcome Back!",
+    "create_account": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "full_name": "Full Name",
+    "login_btn": "Login",
+    "signup_btn": "Sign Up",
+    "dont_have_account": "Don't have an account? Sign Up",
+    "already_have_account": "Already have an account? Login",
+    "email_hint": "you@example.com",
+    "password_hint": "Enter your password",
+    "confirm_password_hint": "Re-enter your password",
+    "name_hint": "Enter your full name"
+  },
+  
+  "crop_screen": {
+    "title": "Crop Recommendation",
+    "nitrogen": "Nitrogen (N)",
+    "phosphorus": "Phosphorus (P)",
+    "potassium": "Potassium (K)",
+    "temperature": "Temperature (°C)",
+    "humidity": "Humidity (%)",
+    "ph": "pH Value",
+    "rainfall": "Rainfall (mm)",
+    "get_recommendation": "Get Recommendation",
+    "soil_guide": "Soil Parameters Guide"
+  },
+  
+  "fertilizer_screen": {
+    "title": "Fertilizer Recommendation",
+    "temperature": "Temperature (°C)",
+    "humidity": "Humidity (%)",
+    "moisture": "Moisture (%)",
+    "soil_type": "Soil Type",
+    "crop_type": "Crop Type",
+    "nitrogen": "Nitrogen (N)",
+    "potassium": "Potassium (K)",
+    "phosphorous": "Phosphorous (P)",
+    "get_recommendation": "Get Fertilizer Recommendation",
+    "fertilizer_guide": "Fertilizer Guide"
+  },
+  
+  "pesticide_screen": {
+    "title": "Pesticide Recommendation",
+    "crop_name": "Crop Name",
+    "problem": "Problem Description",
+    "crop_hint": "Enter crop name (e.g., rice, wheat)",
+    "problem_hint": "Describe the pest/disease",
+    "get_recommendation": "Get Pesticide Recommendation",
+    "pest_guide": "Pest Identification Guide"
+  },
+  
+  "weather_screen": {
+    "title": "Weather Tips",
+    "get_location": "Get My Location",
+    "manual_entry": "Enter Coordinates Manually",
+    "use_gps": "Use GPS",
+    "latitude": "Latitude",
+    "longitude": "Longitude",
+    "get_tips": "Get Weather Tips",
+    "crop_optional": "Crop Type (Optional)",
+    "crop_hint": "e.g., wheat, rice, maize",
+    "advice_title": "Weather Based Advice",
+    "location": "Location",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "conditions": "Conditions",
+    "wind_speed": "Wind Speed",
+    "farming_advice": "Farming Advice",
+    "quick_select": "Quick Select:"
+  },
+  
+  "history_screen": {
+    "title": "History",
+    "clear_all": "Clear all",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "no_recommendations": "No Recommendations Yet",
+    "empty_message": "Get recommendations to see them here",
+    "go_home": "Go to Home"
+  },
+  
+  "result_screen": {
+    "recommended": "Recommended",
+    "details": "Details",
+    "try_another": "Try Another",
+    "save": "Save",
+    "saved_to_history": "Saved to history",
+    "input_data": "Input Parameters",
+    "result": "Result",
+    "application_details": "Application Details"
+  },
+  
+  "logout": {
+    "title": "Logout",
+    "confirmation": "Are you sure you want to logout?",
+    "yes": "Logout",
+    "no": "Cancel"
+  }
+}
